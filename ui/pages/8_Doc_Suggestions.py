@@ -41,7 +41,7 @@ with top_r:
         st.caption("🔒 Admin only")
 
 if not is_admin:
-    st.info("Running gap scans and approving/rejecting suggestions requires the **Admin** role. Sign in as `admin@loopline.dev` to manage the knowledge base.")
+    st.info("Running gap scans and approving/rejecting suggestions requires the **Admin** role.")
 
 try:
     suggestions = api_client.get_doc_suggestions()

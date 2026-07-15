@@ -23,8 +23,7 @@ if user["role"] != "ADMIN":
     hero(
         "Restricted",
         "🔒 Admin access required",
-        "The knowledge base (documents, upload, re-ingest) is only visible to the Admin role. "
-        "Sign in as `admin@loopline.dev` to manage it.",
+        "The knowledge base (documents, upload, re-ingest) is only visible to the Admin role.",
     )
     st.stop()
 

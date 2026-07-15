@@ -101,8 +101,8 @@ def require_agent() -> dict:
         with st.container(border=True):
             with st.form("login_form"):
                 st.markdown('<div class="loopline-card-title">🔐 Sign in</div>', unsafe_allow_html=True)
-                email = st.text_input("Email", placeholder="agent@loopline.dev")
-                password = st.text_input("Password", type="password", placeholder="demo1234")
+                email = st.text_input("Email", placeholder="you@company.com")
+                password = st.text_input("Password", type="password", placeholder="••••••••")
                 submitted = st.form_submit_button("Sign in", type="primary", use_container_width=True)
 
             if submitted:
@@ -114,12 +114,6 @@ def require_agent() -> dict:
                     st.rerun()
                 except api_client.ApiError:
                     st.error("Invalid email or password.")
-
-            with st.expander("Demo credentials"):
-                st.caption("Agent role (escalation queue, conversations)")
-                st.code("email: agent@loopline.dev\npassword: demo1234")
-                st.caption("Admin role (agent permissions + knowledge-base management)")
-                st.code("email: admin@loopline.dev\npassword: admin1234")
 
     st.stop()
 

@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: loopline-support-copilot-api
+    runtime: docker
+    plan: free
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: VOYAGE_API_KEY
+        sync: false
+      - key: NEXTAUTH_SECRET
+        sync: false
+      - key: DATABASE_URL
+        value: sqlite:///./dev.db
+    healthCheckPath: /health

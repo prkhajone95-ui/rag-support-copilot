@@ -1,0 +1,6 @@
+streamlit>=1.40
+requests>=2.32
+pandas>=2.2
+altair>=5.4
+python-dotenv>=1.0
+extra-streamlit-components>=0.1.81
